@@ -23,6 +23,9 @@ jobs:
       - name: Backend build
         run: npm run build -w backend
 
+      - name: Search provider docs check
+        run: node .github/scripts/check-search-provider-docs.mjs
+
       - name: Backend tests
         run: npm test -w backend
 
